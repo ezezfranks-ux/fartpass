@@ -75,7 +75,7 @@ body[theme="beach"] {
 }
 body[theme="murica"] {
     --text-color: #000000;
-    --background: linear-gradient(#e21f1f, #2233cf);
+    --background: linear-gradient(#fa0505, #05fa19);
     --navbar: #e22e2e;
     --accent: #0284d4;
 }
